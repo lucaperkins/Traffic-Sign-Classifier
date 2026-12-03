@@ -1,5 +1,0 @@
-model,params,params per train image,train acc,val acc,test acc,test macro F1
-Regularized CNN,158122,11.2,1.0,0.9977,0.991,0.9907
-Lab 4 CNN,840010,59.7,0.9999,0.9703,0.961,0.9587
-DenseNet121 fine-tuned,7083010,503.4,0.9984,0.852,0.8525,0.8532
-DenseNet121 frozen,7083010,503.4,0.9459,0.7537,0.7706,0.7717
