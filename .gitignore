@@ -1,3 +1,18 @@
+# environment / OS / notebook junk
 .venv/
 .DS_Store
-/gtsrb
+.ipynb_checkpoints/
+__pycache__/
+
+# dataset (download it from Kaggle, see README)
+/gtsrb/
+
+# old experiments, kept locally only
+/saved_models/
+
+# files the notebook writes next to itself when it runs
+# (the final copies we keep are in results/ and models/)
+/*.keras
+/*_history.json
+/results.csv
+/fig_*.png
