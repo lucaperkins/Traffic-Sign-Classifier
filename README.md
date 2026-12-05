@@ -3,7 +3,7 @@
 Course project for **Neural Networks & Deep Learning** (ESILV, A4, 2026).
 We classify 10 classes of German traffic signs ([GTSRB](https://benchmark.ini.rub.de/gtsrb_news.html)) with Keras and compare a baseline CNN, a regularized CNN and transfer learning with DenseNet121.
 
-Everything is in one notebook: [`gtsrb_project_minimal.ipynb`](gtsrb_project_minimal.ipynb) (outputs included, so you can read the results without running anything).
+Everything is in one notebook: [`gtsrb_project.ipynb`](gtsrb_project.ipynb) (outputs included, so you can read the results without running anything).
 
 ## Results
 
@@ -59,7 +59,7 @@ Training curves are in [`results/figures`](results/figures).
 
 ```
 .
-├── gtsrb_project_minimal.ipynb   # the whole project (code, explanations, outputs)
+├── gtsrb_project.ipynb   # the whole project (code, explanations, outputs)
 ├── requirements.txt
 ├── models/
 │   └── 2_regularized_cnn_best_model.keras   # best model (the other ones are 10-43 MB, the notebook recreates them)
